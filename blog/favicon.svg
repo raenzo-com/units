@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="512" y2="512" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1e1e2e"/>
+      <stop offset="100%" stop-color="#181825"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#b4befe" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#1e1e2e" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Base rounded tile (Catppuccin Mocha) -->
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="108" fill="url(#glow)"/>
+
+  <!-- Subtle outer frame -->
+  <rect x="20" y="20" width="472" height="472" rx="90" stroke="#313244" stroke-width="4"/>
+
+  <!-- Minimal YoRHa-inspired corner registration ticks -->
+  <path d="M68 100 V68 H100" stroke="#b4befe" stroke-width="7" stroke-linecap="square" opacity="0.65"/>
+  <path d="M444 412 V444 H412" stroke="#b4befe" stroke-width="7" stroke-linecap="square" opacity="0.65"/>
+
+  <!-- Pure-geometry "0" (outer bounds: x=87..249, y=136..376) -->
+  <rect
+    x="104"
+    y="153"
+    width="128"
+    height="206"
+    rx="40"
+    stroke="#cdd6f4"
+    stroke-width="34"
+  />
+  <!-- Slash inside 0 -->
+  <line
+    x1="144"
+    y1="292"
+    x2="192"
+    y2="220"
+    stroke="#b4befe"
+    stroke-width="24"
+    stroke-linecap="round"
+  />
+
+  <!-- Pure-geometry "L" (outer bounds: x=287..425, y=136..376 — exact cap & baseline match) -->
+  <path
+    d="M304 136 V359 H425"
+    stroke="#cdd6f4"
+    stroke-width="34"
+    stroke-linecap="butt"
+    stroke-linejoin="miter"
+  />
+
+  <!-- Catppuccin Green diamond indicator aligned inside L's upper-right space -->
+  <rect
+    x="371"
+    y="147"
+    width="42"
+    height="42"
+    rx="6"
+    transform="rotate(45 392 168)"
+    fill="#a6e3a1"
+  />
+</svg>
