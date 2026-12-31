@@ -39,6 +39,7 @@
 | 文件 | 规格 | 定位 | 说明 |
 | --- | --- | --- | --- |
 | `lead-mech-avatar.png` | `1024 × 1024` PNG | **首选** | 机械版 · 深色背景头像（Catppuccin Mocha 深底 + YoRHa 轨道与菱形标线） |
+| `lead-mech-avatar-latte.png` | `1024 × 1024` PNG | **首选** | 机械版 · 浅色背景头像（Catppuccin Latte 浅底 + YoRHa 轨道与菱形标线，由 `lead-mech-transparent.png` 合成） |
 | `lead-mech-transparent.png` | `1024 × 1024` RGBA PNG | **首选** | 机械版 · 透明底抠图，适配深浅背景，可直接嵌入 Dashboard UI |
 | `lead-avatar.png` | `1024 × 1024` PNG | 备选 | 人物版 · 深色背景头像（Catppuccin Mocha 深底 + 薰衣草紫六边形光环） |
 | `lead-transparent.png` | `1024 × 1024` RGBA PNG | 备选 | 人物版 · 透明底抠图，适配深浅背景，可直接嵌入 Dashboard UI |

@@ -32,9 +32,11 @@ Homelab Kubernetes 集群基础设施（`home-ops`）设定与资产记录。
 
 ## 视觉资产
 
-沿用 [blog/brand.md](../blog/brand.md) 定义的 **NieR / YoRHa × Catppuccin Mocha** 配色体系（顶部微标为 `UNIT 2C`，底部标识为 `CLUSTER`）。
+沿用 [blog/brand.md](../blog/brand.md) 定义的 **NieR / YoRHa × Catppuccin Mocha / Latte** 双主题配色体系（顶部微标为 `UNIT 2C`，底部标识为 `CLUSTER`）。
 
 | 文件 | 规格 | 说明 |
 | --- | --- | --- |
-| `avatar.png` | `1024 × 1024` PNG | Unit 2C（Cluster）专属 `2C` 徽章头像（适配圆形与方形裁切，由 `avatar.svg` 渲染） |
+| `avatar.png` | `1024 × 1024` PNG | Unit 2C（Cluster）专属 `2C` 徽章头像（Mocha 深色底，适配圆形与方形裁切，由 `avatar.svg` 渲染） |
 | `avatar.svg` | `1024 × 1024` SVG | `avatar.png` 矢量源文件（顶部微标 `UNIT 2C`、纯矢量 `2C` 几何标识与薄荷绿菱形核心）；修改后执行 `rsvg-convert -w 1024 -h 1024 avatar.svg -o avatar.png` 重新导出 |
+| `avatar-latte.png` | `1024 × 1024` PNG | Unit 2C（Cluster）专属 `2C` 徽章头像（Catppuccin Latte 浅色底，适配浅色主题页面，由 `avatar-latte.svg` 渲染） |
+| `avatar-latte.svg` | `1024 × 1024` SVG | `avatar-latte.png` 矢量源文件；修改后执行 `rsvg-convert -w 1024 -h 1024 avatar-latte.svg -o avatar-latte.png` 重新导出 |

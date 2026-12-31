@@ -24,10 +24,12 @@
 
 ## 视觉资产
 
-沿用 [blog/brand.md](../blog/brand.md) 定义的 **NieR / YoRHa 机体编号美学 × Catppuccin Mocha** 配色体系。
+沿用 [blog/brand.md](../blog/brand.md) 定义的 **NieR / YoRHa 机体编号美学 × Catppuccin Mocha / Latte** 双主题配色体系。
 
 | 文件 | 规格 | 说明 |
 | --- | --- | --- |
-| `avatar.png` | `1024 × 1024` PNG | Ryan Valor 专属 `RV` 徽章头像（适配圆形与方形裁切，由 `avatar.svg` 渲染） |
+| `avatar.png` | `1024 × 1024` PNG | Ryan Valor 专属 `RV` 徽章头像（Mocha 深色底，适配圆形与方形裁切，由 `avatar.svg` 渲染） |
 | `avatar.svg` | `1024 × 1024` SVG | `avatar.png` 矢量源文件（顶部微标为 `UNIT 2D`）；修改后执行 `rsvg-convert -w 1024 -h 1024 avatar.svg -o avatar.png` 重新导出 |
+| `avatar-latte.png` | `1024 × 1024` PNG | Ryan Valor 专属 `RV` 徽章头像（Catppuccin Latte 浅色底，适配浅色主题页面，由 `avatar-latte.svg` 渲染） |
+| `avatar-latte.svg` | `1024 × 1024` SVG | `avatar-latte.png` 矢量源文件；修改后执行 `rsvg-convert -w 1024 -h 1024 avatar-latte.svg -o avatar-latte.png` 重新导出 |
 | `avatar-illustrated.png` | `1:1` PNG | Ryan Valor 轻二次元人物插画头像（Catppuccin Mocha 底色 + 薰衣草紫菱形光环 + 领口薄荷绿菱形徽章，适配圆形裁切） |

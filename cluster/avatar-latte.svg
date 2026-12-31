@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <defs>
+    <!-- Crisp Catppuccin Latte radial canvas -->
+    <radialGradient id="av-bg" cx="50%" cy="44%" r="68%">
+      <stop offset="0%" stop-color="#f7f8fc"/>
+      <stop offset="54%" stop-color="#eff1f5"/>
+      <stop offset="100%" stop-color="#dfe3ed"/>
+    </radialGradient>
+
+    <!-- Soft ambient highlights -->
+    <radialGradient id="av-glow-lav" cx="68%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="#7287fd" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#eff1f5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="av-glow-grn" cx="66%" cy="50%" r="30%">
+      <stop offset="0%" stop-color="#40a02b" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#eff1f5" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Subtle technical dot grid -->
+    <pattern id="av-dots" width="32" height="32" patternUnits="userSpaceOnUse">
+      <circle cx="16" cy="16" r="1.2" fill="#bcc0cc" opacity="0.72"/>
+    </pattern>
+
+    <!-- Gradient stroke for diamond crest -->
+    <linearGradient id="crest-stroke" x1="200" y1="200" x2="824" y2="824" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#5457b8" stop-opacity="0.62"/>
+      <stop offset="50%" stop-color="#9ca0b0" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#266b28" stop-opacity="0.56"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Base background -->
+  <rect width="1024" height="1024" fill="url(#av-bg)"/>
+  <rect width="1024" height="1024" fill="url(#av-dots)"/>
+  <rect width="1024" height="1024" fill="url(#av-glow-lav)"/>
+  <rect width="1024" height="1024" fill="url(#av-glow-grn)"/>
+
+  <!-- YoRHa / NieR concentric orbital rings (safe inside circular avatar crop) -->
+  <circle cx="512" cy="512" r="444" stroke="#bcc0cc" stroke-width="2" stroke-dasharray="6 10"/>
+  <circle cx="512" cy="512" r="410" stroke="#acb0be" stroke-width="1.8" opacity="0.88"/>
+  <circle cx="512" cy="512" r="386" stroke="#ccd0da" stroke-width="1.3" opacity="0.9"/>
+
+  <!-- Cardinal hairline crosshairs -->
+  <line x1="42" y1="512" x2="112" y2="512" stroke="#5457b8" stroke-width="2" opacity="0.6"/>
+  <line x1="912" y1="512" x2="982" y2="512" stroke="#5457b8" stroke-width="2" opacity="0.6"/>
+  <line x1="512" y1="42" x2="512" y2="112" stroke="#5457b8" stroke-width="2" opacity="0.6"/>
+  <line x1="512" y1="912" x2="512" y2="982" stroke="#5457b8" stroke-width="2" opacity="0.6"/>
+
+  <!-- Rotated NieR diamond shield -->
+  <rect
+    x="222"
+    y="222"
+    width="580"
+    height="580"
+    transform="rotate(45 512 512)"
+    fill="#ffffff"
+    fill-opacity="0.72"
+    stroke="url(#crest-stroke)"
+    stroke-width="2.5"
+  />
+  <rect
+    x="244"
+    y="244"
+    width="536"
+    height="536"
+    transform="rotate(45 512 512)"
+    stroke="#ccd0da"
+    stroke-width="1.3"
+  />
+
+  <!-- Cardinal diamond pips on the inner ring -->
+  <rect x="504" y="94" width="16" height="16" transform="rotate(45 512 102)" fill="#266b28"/>
+  <rect x="505" y="915" width="14" height="14" transform="rotate(45 512 922)" fill="#5457b8"/>
+  <rect x="95" y="505" width="14" height="14" transform="rotate(45 102 512)" fill="#9ca0b0"/>
+  <rect x="915" y="505" width="14" height="14" transform="rotate(45 922 512)" fill="#9ca0b0"/>
+
+  <!-- Top unit designation micro-label -->
+  <text
+    x="516"
+    y="268"
+    text-anchor="middle"
+    fill="#60637a"
+    font-family="JetBrains Mono, monospace"
+    font-size="22"
+    font-weight="500"
+    letter-spacing="8"
+  >UNIT 2C</text>
+  <line x1="448" y1="292" x2="576" y2="292" stroke="#ccd0da" stroke-width="1.5"/>
+
+  <!-- Centerpiece architectural monogram: 2C (exact y=384..640 height, 46px stroke) -->
+  <!-- "2" bottom base bar in Latte Brand Lavender (clean 45deg miter behind diagonal) -->
+  <rect
+    x="320"
+    y="594"
+    width="162"
+    height="46"
+    fill="#5457b8"
+  />
+
+  <!-- "2" upper arch & exact-tangent 45deg diagonal body (outer center 404,456 R=72; inner r=26) -->
+  <path
+    fill="#4c4f69"
+    d="M 288 384
+       H 404
+       A 72 72 0 0 1 454.91 506.91
+       L 321.82 640
+       H 286
+       V 610.76
+       L 422.38 474.38
+       A 26 26 0 0 0 404 430
+       H 288
+       Z"
+  />
+
+  <!-- "C" architectural glyph (exact matching height y=384..640, pure geometric arcs) -->
+  <path
+    fill="#4c4f69"
+    d="M 736 384
+       V 430
+       H 624
+       A 48 48 0 0 0 576 478
+       V 546
+       A 48 48 0 0 0 624 594
+       H 736
+       V 640
+       H 620
+       A 90 90 0 0 1 530 550
+       V 474
+       A 90 90 0 0 1 620 384
+       Z"
+  />
+
+  <!-- Latte Brand Green diamond node floating inside C's cradle -->
+  <rect
+    x="656"
+    y="488"
+    width="48"
+    height="48"
+    rx="7"
+    transform="rotate(45 680 512)"
+    fill="#266b28"
+  />
+
+  <!-- Bottom designation micro-label -->
+  <line x1="398" y1="712" x2="626" y2="712" stroke="#ccd0da" stroke-width="1.5"/>
+  <text
+    x="515.5"
+    y="756"
+    text-anchor="middle"
+    fill="#5457b8"
+    font-family="JetBrains Mono, monospace"
+    font-size="22"
+    font-weight="500"
+    letter-spacing="7"
+  >CLUSTER</text>
+</svg>
