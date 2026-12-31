@@ -32,6 +32,9 @@ Homelab Kubernetes 集群基础设施（`home-ops`）设定与资产记录。
 
 ## 视觉资产
 
-沿用 [blog/brand.md](../blog/brand.md) 定义的 **NieR / YoRHa × Catppuccin Mocha** 配色体系（顶部微标预留为 `UNIT 2C`）。
+沿用 [blog/brand.md](../blog/brand.md) 定义的 **NieR / YoRHa × Catppuccin Mocha** 配色体系（顶部微标为 `UNIT 2C`，底部标识为 `CLUSTER`）。
 
-> 暂无独立图标 / 徽章资产，后续补充。
+| 文件 | 规格 | 说明 |
+| --- | --- | --- |
+| `avatar.png` | `1024 × 1024` PNG | Unit 2C（Cluster）专属 `2C` 徽章头像（适配圆形与方形裁切，由 `avatar.svg` 渲染） |
+| `avatar.svg` | `1024 × 1024` SVG | `avatar.png` 矢量源文件（顶部微标 `UNIT 2C`、纯矢量 `2C` 几何标识与薄荷绿菱形核心）；修改后执行 `rsvg-convert -w 1024 -h 1024 avatar.svg -o avatar.png` 重新导出 |

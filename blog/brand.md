@@ -27,6 +27,8 @@
 
 | 文件 | 规格 | 说明 |
 | --- | --- | --- |
+| `avatar.png` | `1024 × 1024` PNG | Unit 0L（RaeN 0L）专属 `0L` 徽章头像（适配圆形与方形裁切，由 `avatar.svg` 渲染） |
+| `avatar.svg` | `1024 × 1024` SVG | `avatar.png` 矢量源文件（顶部微标 `UNIT 0L`、底部 `RAEN 0L`）；修改后执行 `rsvg-convert -w 1024 -h 1024 avatar.svg -o avatar.png` 重新导出 |
 | `favicon.svg` | `512 × 512` 纯矢量路径 | Catppuccin Mocha 底色 + 几何 `0L` 标识，无字体依赖，小尺寸（16px）同样清晰 |
 | `og.png` | `1200 × 630` PNG | Open Graph 社交分享封面图（基于 `og.svg` 渲染） |
 | `og.svg` | `1200 × 630` SVG | `og.png` 矢量源文件，如需更换 Slogan，改完文案后执行 `rsvg-convert -w 1200 -h 630 og.svg -o og.png` 即可重新导出 |
