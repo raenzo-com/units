@@ -20,7 +20,7 @@
 
 ## 视觉规范备忘
 
-- 沿用 [blog/brand.md](blog/brand.md) 中的 **NieR / YoRHa × Catppuccin Mocha** 统一视觉体系。
-- `ryan-valor/avatar.svg` 与 `avatar.png` 顶部标识已同步为个人代号 `UNIT 2D`。
-- `blog/avatar.svg`、`blog/avatar.png`（`UNIT 0L`）与 `cluster/avatar.svg`、`cluster/avatar.png`（`UNIT 2C`）已补齐，四机编队均具备统一的 `1024 × 1024` 徽章头像资产。
-- `agent-swarm/` 保留机械中枢版（**首选主力**：`lead-mech-*`）与人物插画版（备选：`lead-*`）两套 Lead 视觉资产，后续 10 个 Worker 池优先沿用机械中枢六边形机体模版扩展。
+- 沿用 [blog/brand.md](blog/brand.md) 中的 **NieR / YoRHa × Catppuccin Mocha / Latte** 双主题统一视觉体系。
+- `ryan-valor/avatar.{svg,png}` 与 `avatar-latte.{svg,png}` 顶部标识已同步为个人代号 `UNIT 2D`。
+- `blog/avatar.{svg,png}`、`blog/avatar-latte.{svg,png}`（`UNIT 0L`）与 `cluster/avatar.{svg,png}`、`cluster/avatar-latte.{svg,png}`（`UNIT 2C`）已补齐深浅双色 `1024 × 1024` 徽章头像资产。
+- `agent-swarm/` 保留机械中枢版（**首选主力**：`lead-mech-avatar.png` 深色、`lead-mech-avatar-latte.png` 浅色、`lead-mech-transparent.png` 透明抠图）与人物插画版（备选：`lead-*`）两套 Lead 视觉资产，后续 10 个 Worker 池优先沿用机械中枢六边形机体模版扩展。
